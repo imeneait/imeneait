@@ -1,6 +1,6 @@
  <div align="center">
 
-# Hi, I'm Imene 👋
+# Welcome on board !
 
 <img src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/header.png" alt="Header" width="100%" />
 
@@ -24,14 +24,15 @@
 
 ---
 
-## 🌸 Azul!
+## 🌸 Azul, it's Imene!
 
-I'm an **AI Research Engineer** working in **Trustworthy AI, Agentic Systems, and Industrial Generative AI**.
+I'm an **AI Research Engineer** working on research on **Trustworthy AI**. My work spans Agentic AI Safety and Industrial Generative AI with experience in Canada, Germany, France and Algeria.
 
-My interests include building reliable AI systems, understanding their behavior, and making their decisions more transparent and trustworthy.
+My work focuses on building reliable AI systems, understanding their behavior, and improving their transparency and trustworthiness.
 
-- **Currently working on:** Auditing deceptive Chain-of-Thought in multi-step agents.
--  **Looking for:** R&D opportunities in Applied AI.
+- **Currently researching:** Deceptive Chain-of-Thought auditing in multi-step agents for runtime detection of harmful multi-agent coordination.
+- **Open to:** AI R&D opportunities, including industrial PhD positions.
+- **Website:** [imeneait.github.io](https://imeneait.github.io)
 
 ---
 
