@@ -1,9 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" alt="" />
 
 # Imene Ait Abdellah
-**AI Research Engineer · Trustworthy AI**
+**AI Research Engineer**
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FFCA3A&center=true&vCenter=true&width=680&lines=AI+Research+Engineer+%E2%9C%A8;AI+for+Social+Impact;Agentic+Systems+%26+Industrial+GenAI;Bonjour+Paris+%F0%9F%93%8D" alt="Typing SVG" />
