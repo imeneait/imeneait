@@ -58,10 +58,13 @@ My work focuses on building reliable AI systems, understanding their behavior, a
 
 ### Evaluation, Reliability & Explainability
 
-![Adversarial Testing](https://img.shields.io/badge/Adversarial_Testing-D32F2F?style=flat)
-![Concept Drift](https://img.shields.io/badge/Concept_Drift-F57C00?style=flat)
-![Calibration](https://img.shields.io/badge/Calibration_(ECE)-7B1FA2?style=flat)
-![Benchmarking](https://img.shields.io/badge/Benchmarking-388E3C?style=flat)
+- **LLM & RAG evaluation:** faithfulness, answer relevancy, and context precision/recall scoring with **DeepEval** and **RAGAS**.
+- **LLM-as-a-judge:** rubric-based grading with G-Eval-style metrics, with judge outputs checked against human labels.
+- **Hallucination & grounding checks:** claim-level verification against retrieved context, tracked with **DeepEval** and **TruLens**.
+- **Agent evaluation:** trajectory and tool-call correctness, task completion, and step-level failure analysis using **Inspect AI** and **LangSmith** traces.
+- **Red teaming & adversarial testing:** prompt injection, jailbreak, and robustness probes with **garak** and **Promptfoo**.
+- **Benchmarking: lm-evaluation-harness** and **Inspect AI**, with fixed seeds.
+- **Reliability & calibration:** ECE and reliability diagrams, drift monitoring on inputs and outputs, and explainability on model decisions.
 
 ### Programming, Data & MLOps Engineering
 
