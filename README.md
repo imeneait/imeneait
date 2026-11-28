@@ -26,7 +26,7 @@
 
 ## 🌸 Azul, it's Imene!
 
-I'm an **AI Research Engineer** working on research on **Trustworthy AI**. My work spans Agentic AI Safety and Industrial Generative AI with experience in Canada, Germany, France and Algeria.
+I'm an **AI Research Engineer** working on **Trustworthy AI**. My work spans **Agentic AI Safety** and **Industrial Generative AI**, with international experience across 🇨🇦 Canada, 🇩🇪 Germany, 🇫🇷 France, and 🇩🇿 Algeria.
 
 My work focuses on building reliable AI systems, understanding their behavior, and improving their transparency and trustworthiness.
 
