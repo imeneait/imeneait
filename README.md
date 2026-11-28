@@ -28,7 +28,7 @@
 
 I'm an **AI Research Engineer** working on **Trustworthy AI**. My work spans **Agentic AI Safety** and **Industrial Generative AI**, with international experience across 🇨🇦 Canada, 🇩🇪 Germany, 🇫🇷 France, and 🇩🇿 Algeria.
 
-My work focuses on building reliable AI systems, understanding their behavior, and improving their transparency and trustworthiness.
+My work focuses on building reliable AI systems, understanding their behavior, and detecting their deceptive behavior.
 
 - **Currently researching:** Deceptive Chain-of-Thought auditing in multi-step agents for runtime detection of harmful multi-agent coordination.
 - **Open to:** AI R&D opportunities, including industrial PhD positions.
@@ -46,7 +46,7 @@ My work focuses on building reliable AI systems, understanding their behavior, a
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5722?style=flat&logo=openai&logoColor=white)
 ![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-512BD4?style=flat&logo=microsoftazure&logoColor=white)
 ![Azure AI](https://img.shields.io/badge/Azure_AI-0089D6?style=flat&logo=microsoftazure&logoColor=white)
-![Chain-of-Thought](https://img.shields.io/badge/Chain_of_Thought-9C27B0?style=flat)
+
 
 ### Machine Learning, Deep Learning & GenAI
 
