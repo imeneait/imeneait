@@ -41,6 +41,7 @@ My work focuses on building reliable AI systems, understanding their behavior, a
 ### Agentic AI & Generative Systems
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=flat&logo=microsoft&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5722?style=flat&logo=openai&logoColor=white)
 ![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-512BD4?style=flat&logo=microsoftazure&logoColor=white)
@@ -56,47 +57,44 @@ My work focuses on building reliable AI systems, understanding their behavior, a
 ![SSL & Few-Shot](https://img.shields.io/badge/SSL_%7C_Few_Shot-E91E63?style=flat)
 ![Generative Models](https://img.shields.io/badge/Generative_Models-673AB7?style=flat)
 
-## Evaluation, Security & Observability for GenAI
-
-### Evaluation
 
 ## Evaluation, Security & Observability for GenAI
 
-### Evaluation
+**Evaluation** &nbsp;
+![DeepEval](https://img.shields.io/badge/DeepEval-4CAF50?style=flat)
+![RAGAS](https://img.shields.io/badge/RAGAS-4CAF50?style=flat)
+![TruLens](https://img.shields.io/badge/TruLens-4CAF50?style=flat)
+![Inspect AI](https://img.shields.io/badge/Inspect_AI-4CAF50?style=flat)
+![lm-evaluation-harness](https://img.shields.io/badge/lm--evaluation--harness-4CAF50?style=flat)
+![HELM](https://img.shields.io/badge/HELM-4CAF50?style=flat)
 
-| Area | Tools |
-|---|---|
-| **RAG evaluation & LLM-as-a-judge** | ![DeepEval](https://img.shields.io/badge/DeepEval-4CAF50?style=flat) ![RAGAS](https://img.shields.io/badge/RAGAS-4CAF50?style=flat) |
-| **Hallucination & grounding** | ![TruLens](https://img.shields.io/badge/TruLens-4CAF50?style=flat) |
-| **Agent evaluation** | ![Inspect AI](https://img.shields.io/badge/Inspect_AI-4CAF50?style=flat) |
-| **Benchmarking** | ![lm-evaluation-harness](https://img.shields.io/badge/lm--evaluation--harness-4CAF50?style=flat) ![HELM](https://img.shields.io/badge/HELM-4CAF50?style=flat) |
+**Security** &nbsp;
+![Garak](https://img.shields.io/badge/Garak-D32F2F?style=flat)
+![PyRIT](https://img.shields.io/badge/PyRIT-D32F2F?style=flat)
+![Promptfoo](https://img.shields.io/badge/Promptfoo-D32F2F?style=flat)
+![Presidio](https://img.shields.io/badge/Presidio-D32F2F?style=flat)
+![Llama Guard](https://img.shields.io/badge/Llama_Guard-D32F2F?style=flat)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-D32F2F?style=flat)
 
-### LLM Security
+**Observability** &nbsp;
+![Langfuse](https://img.shields.io/badge/Langfuse-F57C00?style=flat)
+![LangSmith](https://img.shields.io/badge/LangSmith-F57C00?style=flat&logo=langchain&logoColor=white)
+![Arize Phoenix](https://img.shields.io/badge/Arize_Phoenix-F57C00?style=flat)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-F57C00?style=flat&logo=opentelemetry&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-F57C00?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F57C00?style=flat&logo=grafana&logoColor=white)
+![Evidently AI](https://img.shields.io/badge/Evidently_AI-F57C00?style=flat)
+![Locust](https://img.shields.io/badge/Locust-F57C00?style=flat)
+![k6](https://img.shields.io/badge/k6-F57C00?style=flat&logo=k6&logoColor=white)
+![Helicone](https://img.shields.io/badge/Helicone-F57C00?style=flat)
 
-| Area | Tools |
-|---|---|
-| **Prompt injection & jailbreak** | ![Garak](https://img.shields.io/badge/Garak-D32F2F?style=flat) ![PyRIT](https://img.shields.io/badge/PyRIT-D32F2F?style=flat) ![Promptfoo](https://img.shields.io/badge/Promptfoo-D32F2F?style=flat) |
-| **Data leakage** | ![Presidio](https://img.shields.io/badge/Presidio-D32F2F?style=flat) |
-| **Toxicity & bias** | ![Llama Guard](https://img.shields.io/badge/Llama_Guard-D32F2F?style=flat) |
-| **Vulnerabilities** | ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-D32F2F?style=flat) |
+**Governance** &nbsp;
+![Credo AI](https://img.shields.io/badge/Credo_AI-673AB7?style=flat)
+![OneTrust](https://img.shields.io/badge/OneTrust-673AB7?style=flat)
+![Keycloak](https://img.shields.io/badge/Keycloak-673AB7?style=flat)
+![IBM watsonx.governance](https://img.shields.io/badge/IBM_watsonx.governance-673AB7?style=flat)
+![Microsoft Purview](https://img.shields.io/badge/Microsoft_Purview-673AB7?style=flat)
 
-### Observability
-
-| Area | Tools |
-|---|---|
-| **Tracing** | ![Langfuse](https://img.shields.io/badge/Langfuse-F57C00?style=flat) ![LangSmith](https://img.shields.io/badge/LangSmith-F57C00?style=flat&logo=langchain&logoColor=white) |
-| **Debugging** | ![Arize Phoenix](https://img.shields.io/badge/Arize_Phoenix-F57C00?style=flat) |
-| **Monitoring** | ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-F57C00?style=flat&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-F57C00?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F57C00?style=flat&logo=grafana&logoColor=white) |
-| **Drift detection** | ![Evidently AI](https://img.shields.io/badge/Evidently_AI-F57C00?style=flat) |
-| **Load & cost testing** | ![Locust](https://img.shields.io/badge/Locust-F57C00?style=flat) ![k6](https://img.shields.io/badge/k6-F57C00?style=flat&logo=k6&logoColor=white) ![Helicone](https://img.shields.io/badge/Helicone-F57C00?style=flat) |
-
-### Governance
-
-| Area | Tools |
-|---|---|
-| **Compliance** | ![Credo AI](https://img.shields.io/badge/Credo_AI-673AB7?style=flat) ![OneTrust](https://img.shields.io/badge/OneTrust-673AB7?style=flat) |
-| **Access control** | ![Keycloak](https://img.shields.io/badge/Keycloak-673AB7?style=flat) |
-| **Risk management** | ![IBM watsonx.governance](https://img.shields.io/badge/IBM_watsonx.governance-673AB7?style=flat) ![Microsoft Purview](https://img.shields.io/badge/Microsoft_Purview-673AB7?style=flat) |
 ### Quality / Latency / Cost Trade-offs
 
 | Lever | Approach | Tools |
