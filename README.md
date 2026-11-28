@@ -58,13 +58,15 @@ My work focuses on building reliable AI systems, understanding their behavior, a
 
 ### Evaluation, Reliability & Explainability
 
-- **LLM & RAG evaluation:** faithfulness, answer relevancy, and context precision/recall scoring with **DeepEval** and **RAGAS**.
-- **LLM-as-a-judge:** rubric-based grading with G-Eval-style metrics, with judge outputs checked against human labels.
-- **Hallucination & grounding checks:** claim-level verification against retrieved context, tracked with **DeepEval** and **TruLens**.
-- **Agent evaluation:** trajectory and tool-call correctness, task completion, and step-level failure analysis using **Inspect AI** and **LangSmith** traces.
-- **Red teaming & adversarial testing:** prompt injection, jailbreak, and robustness probes with **garak** and **Promptfoo**.
-- **Benchmarking: lm-evaluation-harness** and **Inspect AI**, with fixed seeds.
-- **Reliability & calibration:** ECE and reliability diagrams, drift monitoring on inputs and outputs, and explainability on model decisions.
+| Area | What I do | Tools |
+|---|---|---|
+| **LLM & RAG evaluation** | Faithfulness, answer relevancy, and context precision/recall scoring | `DeepEval` · `RAGAS` |
+| **LLM-as-a-judge** | Rubric-based grading with G-Eval-style metrics, judge outputs checked against human labels | `DeepEval` |
+| **Hallucination & grounding** | Claim-level verification against retrieved context | `DeepEval` · `TruLens` |
+| **Agent evaluation** | Trajectory and tool-call correctness, task completion, step-level failure analysis | `Inspect AI` · `LangSmith` |
+| **Red teaming** | Prompt injection, jailbreak, and robustness probes | `garak` · `Promptfoo` |
+| **Benchmarking** | Reproducible benchmark runs with fixed seeds | `lm-evaluation-harness` · `Inspect AI` |
+| **Reliability & calibration** | ECE and reliability diagrams, drift monitoring on inputs and outputs, explainability on model decisions | |
 
 ### Programming, Data & MLOps Engineering
 
