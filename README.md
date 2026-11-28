@@ -56,17 +56,56 @@ My work focuses on building reliable AI systems, understanding their behavior, a
 ![SSL & Few-Shot](https://img.shields.io/badge/SSL_%7C_Few_Shot-E91E63?style=flat)
 ![Generative Models](https://img.shields.io/badge/Generative_Models-673AB7?style=flat)
 
-### Evaluation, Reliability & Explainability
+## Evaluation, Security & Observability for GenAI
+
+### Evaluation & Reliability
 
 | Area | What I do | Tools |
 |---|---|---|
-| **LLM & RAG evaluation** | Faithfulness, answer relevancy, and context precision/recall scoring | `DeepEval` · `RAGAS` |
-| **LLM-as-a-judge** | Rubric-based grading with G-Eval-style metrics, judge outputs checked against human labels | `DeepEval` |
+| **LLM & RAG evaluation** | Faithfulness, answer relevancy, context precision/recall | `DeepEval` · `RAGAS` |
+| **LLM-as-a-judge** | An LLM scores another model's answers against defined criteria, checked against human labels | `DeepEval` |
 | **Hallucination & grounding** | Claim-level verification against retrieved context | `DeepEval` · `TruLens` |
 | **Agent evaluation** | Trajectory and tool-call correctness, task completion, step-level failure analysis | `Inspect AI` · `LangSmith` |
-| **Red teaming** | Prompt injection, jailbreak, and robustness probes | `garak` · `Promptfoo` |
-| **Benchmarking** | Reproducible benchmark runs with fixed seeds | `lm-evaluation-harness` · `Inspect AI` |
-| **Reliability & calibration** | ECE and reliability diagrams, drift monitoring on inputs and outputs, explainability on model decisions | |
+| **Benchmarking** | Standardized, multi-dimensional comparison (accuracy, robustness, fairness, efficiency) | `lm-evaluation-harness` · `HELM` |
+| **Calibration & explainability** | ECE, reliability diagrams, explanations of model decisions | |
+
+### LLM Security
+
+| Area | What I do | Tools |
+|---|---|---|
+| **Prompt injection & jailbreak** | Test resistance to adversarial attacks | `Garak` · `PyRIT` · `Promptfoo` |
+| **Data leakage** | Detect leaks of sensitive data | `Presidio` |
+| **Toxicity & bias** | Detect harmful or discriminatory outputs | `Llama Guard` · `DeepEval` |
+| **Vulnerabilities** | Test the GenAI application for security flaws | `OWASP ZAP` |
+
+### LLM Observability
+
+| Area | What I do | Tools |
+|---|---|---|
+| **Tracing** | Follow every step of a request (LLM, RAG, tools, agents) | `Langfuse` · `LangSmith` |
+| **Monitoring** | Latency, tokens, cost, errors, infrastructure | `OpenTelemetry` · `Prometheus` · `Grafana` |
+| **Drift detection** | Detect performance degradation over time | `Evidently AI` |
+| **Debugging** | Trace bad answers back to their source | `LangSmith` · `Arize Phoenix` |
+| **Load & cost testing** | Latency, TTFT, throughput, cost per request | `Locust` · `k6` · `Helicone` |
+
+### LLM Governance
+
+| Area | What I do | Tools |
+|---|---|---|
+| **Compliance** | Check alignment with regulations | `Credo AI` · `OneTrust` |
+| **Auditability** | Keep histories of requests and decisions | `Langfuse` |
+| **Access control** | Manage permissions and data access | `Keycloak` |
+| **Risk management** | Identify and document model risks | `IBM watsonx.governance` · `Microsoft Purview` |
+
+### Quality / Latency / Cost Trade-offs
+
+| Lever | Approach | Tools |
+|---|---|---|
+| **Quality** | Stronger model, larger context, or RAG | `RAGAS` · `DeepEval` |
+| **Latency** | Fewer tokens, streaming, caching, smaller model | `Redis` · `vLLM` |
+| **Cost** | Cheaper models, quantization, model routing | `LiteLLM` · `llama.cpp` |
+| **Benchmarking** | Compare configurations on the same queries | `MLflow` · `Langfuse` |
+| **Optimization** | Measure the quality/cost/time ratio | `LlamaIndex` · `Promptfoo` |
 
 ### Programming, Data & MLOps Engineering
 
