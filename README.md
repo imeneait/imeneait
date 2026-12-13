@@ -83,7 +83,6 @@ My work focuses on building reliable AI systems, understanding their behavior, a
 ![Prometheus](https://img.shields.io/badge/Prometheus-F57C00?style=flat&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F57C00?style=flat&logo=grafana&logoColor=white)
 ![Evidently AI](https://img.shields.io/badge/Evidently_AI-F57C00?style=flat)
-![Locust](https://img.shields.io/badge/Locust-F57C00?style=flat)
 ![k6](https://img.shields.io/badge/k6-F57C00?style=flat&logo=k6&logoColor=white)
 ![Helicone](https://img.shields.io/badge/Helicone-F57C00?style=flat)
 
