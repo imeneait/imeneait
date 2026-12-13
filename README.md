@@ -32,7 +32,6 @@ My work focuses on building reliable AI systems, understanding their behavior, a
 
 - **Currently researching:** Deceptive Chain-of-Thought auditing in multi-step agents for runtime detection of harmful multi-agent coordination.
 - **Open to:** AI R&D opportunities, including industrial PhD positions.
-- **Website:** [imeneait.github.io](https://imeneait.github.io)
 
 ---
 
